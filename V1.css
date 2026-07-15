@@ -78,6 +78,11 @@ p { margin-bottom: 1rem; }
   justify-content: center;
 
 }
+.hero{
+  background-image: url("assets/pillar_education_1.jpg");
+  mask-image: linear-gradient(to bottom, rgb(255, 255, 255) 70%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom,mas rgb(255, 255, 255) 70%, transparent 100%);
+}
 .btn-primary{
   padding: 1rem 2rem;
   font-size: 1.1rem;
@@ -294,7 +299,7 @@ li a {
 }
 .footer {
   padding-top: 1rem;
-  k-image: linear-gradient(to top, rgb(255, 255, 255) 70%, transparent 100%);
+  mask-image: linear-gradient(to top, rgb(255, 255, 255) 70%, transparent 100%);
   -webkit-mask-image: linear-gradient(to top,mas rgb(255, 255, 255) 70%, transparent 100%);
   background: linear-gradient(135deg, rgb(3, 90, 240) ,rgb(76, 76, 213));
   color: #fff;
