@@ -3,250 +3,139 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Esphaera.com</title>
-  <meta name="description"
-        content="Supplier of Arduino, Raspberry Pi, sensors, robotics kits and provider of practical courses & coaching on electronics, robotics and Arduino‑controlled RC cars." />
+  <title>Esphaera - Electronics & Training</title>
+  <meta name="description" content="Supplier of electronics kits and provider of practical courses & coaching." />
   <link rel="stylesheet" href="style.css" />
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
-
 </head>
 <body>
+  <canvas id="bg-canvas"></canvas>
   <!-- NAV -->
-  <header class="hero">
   <nav class="nav">
-    <div class="nav-inner container">
-      <div class="brand">
-        <div class="logo" aria-hidden="true"></div>
-        <div>
-          <div style="font-size:15px;">Esphaera</div>
-          <small>Electronics and Education</small>
-        </div>
-      </div>
-    <div class="menu-toggle">
-      <label for="nav-toggle" class="nav-toggle-label">
-        <span class="hamburger"></span>
-      </label>
+    <div class="brand">
+      <div class="logo"></div>
+      <div>Esphaera</div>
     </div>
-      <div class="menu">
-        <a href="#products">Products</a>
-        <a href="#courses">Courses</a>
-        <a href="#coaching">Coaching</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-        <a class="btn" href="#contact">Get Quote</a>
-      </div>
+    
+    <div class="menu" id="nav-menu">
+      <a href="#mock-ui">Projects</a>
+      <a href="#courses">Courses</a>
+      <a href="https://softechsupply.com/contact-us">Contact</a>
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
     </div>
   </nav>
 
   <!-- HERO -->
-  
-    <div class="hero-bg" aria-hidden="true"></div>
-    <div class="container hero-inner">
-      <div class="hero-text">
-        <div class="kicker"><span class="dot"></span>Quality Parts • Expert Guidance</div>
-        <h1 style="font-family: 'Courier New', Courier, monospace; font-weight: bold; font-size: 7rem; margin-bottom: 0rem;">Esphaera</h1>
-        <h1 style="font-family: 'Courier New', Courier, monospace; font-size: 2rem; margin-top: 0;">Electronics and Training</h1>
-        <p class="lead">
-          We stock a wide range of sensors, boards, cables and prototyping gear for hobbyists, educators and engineers.
-          Complement your build with our hands‑on Arduino boards, sensors and RC‑car courses or book a coaching session to bring your ideas to life.
-        </p>
-        <div class="cta-group">
-          <a href="#products" class="btn primary">Shop Components</a>
-          <a href="#courses" class="btn">Explore Courses</a>
+  <main class="hero container">
+    
+    <h1 class="text-balance" style="padding-top: 5rem;">
+      Esphaera. <br />
+      <span style="color: var(--text-muted);">Electronics & Training.</span>
+    </h1>
+
+    <p class="lead text-balance" style="margin-bottom: 2.5rem;">
+      The ultimate platform for modern makers. Ship production-ready projects  with an uncompromising, distraction-free workflow.
+    </p>
+
+    <div class="flex gap-4 cta-group justify-center">
+      <a href="#products" class="btn btn-primary">
+        Start Building
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </a>
+      <a href="#courses" class="btn btn-secondary">Explore Courses</a>
+    </div>
+
+    <!-- MOCK UI / TERMINAL -->
+    <div class="mock-ui" id="mock-ui">
+      <div class="mock-header">
+        <div class="mock-dots">
+          <div class="mock-dot"></div>
+          <div class="mock-dot"></div>
+          <div class="mock-dot"></div>
+        </div>
+        
+      </div>
+      <div class="mock-terminal">
+        <div class="terminal-line"><span style="color: #000;">~</span> Fetching projects</div>
+        <div class="terminal-line" style="color: var(--text-muted); margin-top: 1rem;">✔ Resolving packages...</div>
+        <div class="terminal-line" style="color: var(--text-muted);">✔ Fetching dependencies...</div>
         </div>
       </div>
     </div>
-  </header>
+  </main>
 
-  <!-- FEATURES -->
-  <section class="features section" id="features">
+  <!-- FEATURES BENTO -->
+  <section class="section" id="courses">
     <div class="container">
       <h2 class="section-title">Why Choose Us</h2>
-      <p class="section-subtitle">
-        Trusted supplier and educator for makers, students and professionals.
-      </p>
-      <div class="features-grid">
-        <div class="feature-column">
-          <div class="feature-card" style="height : 630px">
-            <div class="feature-icon">
-              <!-- SVG: electronic component -->
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L15 9h5l-7 5 7 5h-5l-3-7-3 7h-5l7-5z"/></svg>
-            </div>
-            <h3>Electronic Components</h3>
-            <p>Extensive inventory of sensors, microcontrollers, breakout boards, passives and wiring – everything you need to prototype and produce.</p>
-            <div class="electronics-peek">
-              <div class="electronics-row">
-                <div class="electronics-item">
-                  <h3>Micro-computers</h3>
-                  <img src="./devices/ARDUINO_UNO.jpg" alt="ARDUINO UNO" />
-                </div>
-                
-                <div class="electronics-item">
-                  <h3>Development Boards</h3>
-                  <img src="./devices/MCP2515.webp" alt="ESP32 DevKit" />
-                </div>
-              <div class="electronics-item">
-                  <h3> Controllers & Motors</h3>
-                  <img src="./devices/MOTOR1.webp" alt="Arduino Nano" height="170px" width="170px"/>
-                </div>
-              </div>
-            </div>
-            <button class="btn" style="display: block; position: relative; z-index: 1; top: 85px; left: 340px;">Browse Components</button>
+      <p class="section-subtitle">Trusted supplier and educator for makers, students and professionals.</p>
+      
+      <div class="bento-grid">
+
+        <!-- Feature 1 -->
+        <div class="bento-card">
+          <div class="bento-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </div>
+          <h3>Courses & Training</h3>
+          <p>Hands‑on workshops, online tutorials and certification programs covering Arduino, Raspberry Pi, sensor integration and PCB basics.</p>
+          <div class="bento-image">
+             <img src="./assets/DSC.png" alt="Course Training" />
           </div>
         </div>
-        <div class="feature-column">
-          <div class="feature-card" style="background-image: url('assets/Learning.png'); background-size: cover; background-position: center; backdrop-filter: blur(2px); color: white; font-weight: bold;">
-            <div class="feature-icon">
-              <!-- SVG: graduation cap -->
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18l-4-4h2l5-5V4h-2v4l-4 4H3zM7 15v3H5v-2H3v2H1v-2h2v-3L5 9h2zm8-6v2H9V9h2z"/></svg>
-            </div>
-            <h3>Courses & Training</h3>
-            <p>Hands‑on workshops, online tutorials and certification programs covering Arduino, Raspberry Pi, sensor integration and PCB basics.</p>
-            <div class="feature-tags">
-              <span class="tag">Beginner</span>
-              <span class="tag">Intermediate</span>
-              <span class="tag">Certification</span>
-            </div>
+
+        <!-- Feature 2 -->
+        <div class="bento-card">
+          <div class="bento-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
           </div>
-          <div class="feature-card" style>
-            <div class="feature-icon">
-              <!-- SVG: robot arm -->
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2h3.5l2-2H7l2 2h3.5V3h2zm1 14h2v-2h-2v2zm5-7H9v2h8v-2z"/></svg>
-            </div>
-            <h3>Coaching & Projects</h3>
-            <p>Personalized guidance on hobbyist and educational projects, including Arduino‑controlled robots, autonomous RC cars and IoT prototypes.</p>
-            <div class="feature-tags">
-              <span class="tag">Robotics</span>
-              <span class="tag">IoT</span>
-            </div>
+          <h3>Coaching & Projects</h3>
+          <p>Personalized guidance on hobbyist and educational projects, including Arduino‑controlled robots, autonomous RC cars and IoT prototypes.</p>
+          <div class="bento-image">
+             <img src="./assets/Learning.png" alt="Coaching Session" />
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PRODUCT SHOWCASE -->
-  <section class="product-section section" id="products">
-    <div class="container">
-      <h2 class="section-title">Featured Products</h2>
-      <p class="section-subtitle">
-        A curated selection of popular boards, sensors and kits – updated weekly.
-      </p>
-      <div class="product-grid">
-        <!-- Repeat as needed; using placeholder images from ./devices -->
-        <div class="product-card">
-          <div class="product-image">
-            <img src="./devices/ARDUINO_UNO.jpg" alt="Arduino Uno R3" />
-          </div>
-          <div class="product-info">
-            <h3>Arduino Uno R3</h3>
-            <p class="price">$22.99</p>
-            <p>Classic ATmega328P board – ideal for beginners and prototyping.</p>
-          </div>
-        </div>
-        <div class="product-card">
-          <div class="product-image">
-            <img src="./devices/RASBERRY PI 4 8BG.jpg" alt="Raspberry Pi 4 Model B" />
-          </div>
-          <div class="product-info">
-            <h3>Raspberry Pi 4 8GB</h3>
-            <p class="price">$170.00</p>
-            <p>Powerful SBC for desktop replacement, media centres and AI projects.</p>
-          </div>
-        </div>
-        <div class="product-card">
-          <div class="product-image">
-            <img src="./devices/ultrasonic-sensor-HCSR04-1.jpg" alt="HC‑SR04 Ultrasonic Sensor" />
-          </div>
-          <div class="product-info">
-            <h3>HC‑SR04 Ultrasonic Distance Sensor</h3>
-            <p class="price">$3.99</p>
-            <p>Non‑contact measurement from 2 cm to 4 m – perfect for robots.</p>
-          </div>
-        </div>
-        <div class="product-card">
-          <div class="product-image">
-            <img src="./devices/MOTOR1.webp" alt="MG90S Metal Gear Servo" />
-          </div>
-          <div class="product-info">
-            <h3>Dual Shaft DC Motor</h3>
-            <p class="price">$8.50</p>
-            <p>Dual shaft DC motor for RC projects. Can work both in air and water.</p>
-        </div>
-      </div>
-      <div class="cta-group" style="margin-top:2rem; justify-content:center;">
-        <a href="#products" class="btn-primary">Browse More Products</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONIALS -->
-  <section class="testimonials section" id="testimonials">
-    <div class="container">
-      <h2 class="section-title">What Our Learners Say</h2>
-      <div class="testimonials-grid">
-        <div class="testimonial-card">
-          <div class="testimonial-avatar">
-            <img src="./assets/pillar_education_1.jpg" alt="Student smiling" />
-          </div>
-          <blockquote>
-            “The Arduino starter kit plus the weekend workshop gave me the confidence to build my first autonomous robot. Highly recommend!”
-          </blockquote>
-          <p class="author-name">– Maya L., High School Senior</p>
-        </div>
-        <div class="testimonial-card">
-          <div class="testimonial-avatar">
-            <img src="./assets/DSC0183.png" alt="Instructor pointing at board" style="width: 100%; height: auto;" />
-          </div>
-          <blockquote>
-            “As a teacher I bought bulk sensors for my class and used your lesson plans – the students loved the hands‑on projects.”
-          </blockquote>
-          <p class="author-name">– Prof. Davoud R., University Lecturer</p>
-        </div>
-        <div class="testimonial-card">
-          <div class="testimonial-avatar">
-            <img src="./assets/DSC0034.jpg" alt="Two people examining a circuit" />
-          </div>
-          <blockquote>
-            “I needed a specific LiPo battery for my racing drone – you had it in stock and shipped same day. Great service!”
-          </blockquote>
-          <p class="author-name">– Raj Patel, RC Hobbyist</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CALL TO ACTION -->
-  <section class="cta-section section">
-    <div class="container">
-      <h2 class="section-title">Ready to Start Your Next Build?</h2>
-      <p class="section-subtitle">
-        Browse our catalogue, enroll in a course or book a coaching session – we’re here to help you succeed.
-      </p>
-      <div class="cta-group">
-        <a href="#products" class="btn primary">Shop Now</a>
-        <a href="#courses" class="btn">View Courses</a>
-        <a href="#testimonials" class="btn">Book Coaching</a>
+  <!-- CTA -->
+  <section class="section">
+    <div class="container text-center">
+      <h2>Ready to Start Your Next Build?</h2>
+      <p class="section-subtitle" style="margin-bottom: 2rem;">Browse our catalogue, enroll in a course or book a coaching session.</p>
+      <div class="flex gap-4 justify-center">
+        <a href="https://softechsupply.com/shop" class="btn btn-primary">Shop Now</a>
+        <a href="https://softechsupply.com/contact-us" class="btn btn-secondary">Contact Us</a>
       </div>
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer class="footer" id="contact">
-    <div class="container footer-inner">
-      <div>
-        &copy; <span id="year"></span> SoftTechSupply. All rights reserved.
-      </div>
-      <div>
-        <a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms of Service</a>
-      </div>
+    <div class="container">
+      &copy; <span id="year"></span> Esphaera. All rights reserved.
+      <br/><br/>
+      <a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms of Service</a>
     </div>
   </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <script src="script.js"></script>
+  <script src="fabric-dots.js"></script>
 </body>
 </html>
