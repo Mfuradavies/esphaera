@@ -144,8 +144,14 @@ function createProjectCards() {
     }, i * 150 + 50);
   });
 
-  const hero = document.querySelector('.hero.container');
-  if (hero) hero.appendChild(container);
+  const heroInner = document.querySelector('.hero .container');
+  if (heroInner) {
+    heroInner.appendChild(container);
+  } else {
+    const heroEl = document.querySelector('.hero');
+    if (heroEl) heroEl.appendChild(container);
+    else console.error('No hero element found to append project cards.');
+  }
 }
 
 // FIX: Wait for the DOM to load, then select and observe

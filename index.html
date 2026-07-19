@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <canvas id="bg-canvas"></canvas>
+
   <!-- NAV -->
   <nav class="nav">
     <div class="brand">
@@ -17,7 +17,7 @@
     </div>
     
     <div class="menu" id="nav-menu">
-      <a href="#mock-ui">Projects</a>
+      <a href="">Projects</a>
       <a href="#courses">Courses</a>
       <a href="https://softechsupply.com/contact-us">Contact</a>
     </div>
@@ -32,26 +32,27 @@
   </nav>
 
   <!-- HERO -->
-  <main class="hero container">
+  <main class="hero">
+    <div class="container">
     
     <h1 class="text-balance" style="padding-top: 5rem;">
       Esphaera. <br />
-      <span style="color: var(--text-muted);">Electronics & Training.</span>
+      <span style="color: black;">Electronics & Training.</span>
     </h1>
 
-    <p class="lead text-balance" style="margin-bottom: 2.5rem;">
+    <p class="lead text-balance" style="margin-bottom: 2.5rem; color: white;">
       The ultimate platform for modern makers. Ship production-ready projects  with an uncompromising, distraction-free workflow.
     </p>
 
     <div class="flex gap-4 cta-group justify-center">
-      <a href="#products" class="btn btn-primary">
+      <a href="https://softechsupply.com/" class="btn btn-primary">
         Start Building
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <line x1="5" y1="12" x2="19" y2="12"></line>
           <polyline points="12 5 19 12 12 19"></polyline>
         </svg>
       </a>
-      <a href="#courses" class="btn btn-secondary">Explore Courses</a>
+      <a href="https://softechsupply.com/html-course" class="btn btn-secondary" style="background: rgba(255, 255, 255, 0.681)">Explore Courses</a>
     </div>
 
     <!-- MOCK UI / TERMINAL -->
@@ -70,6 +71,7 @@
         <div class="terminal-line" style="color: var(--text-muted);">✔ Fetching dependencies...</div>
         </div>
       </div>
+    </div>
     </div>
   </main>
 
@@ -117,7 +119,7 @@
 
   <!-- CTA -->
   <section class="section">
-    <div class="container text-center">
+    <div class="container text-center" id="cta">
       <h2>Ready to Start Your Next Build?</h2>
       <p class="section-subtitle" style="margin-bottom: 2rem;">Browse our catalogue, enroll in a course or book a coaching session.</p>
       <div class="flex gap-4 justify-center">
@@ -129,10 +131,37 @@
 
   <!-- FOOTER -->
   <footer class="footer" id="contact">
-    <div class="container">
-      &copy; <span id="year"></span> Esphaera. All rights reserved.
-      <br/><br/>
-      <a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms of Service</a>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><p>E</p></div>
+        <strong>Esphaera</strong>
+        <p class="muted">Electronics & Training</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quicklinks</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="https://softechsupply.com/shop">Shop</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#mock-ui">Projects</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-support">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="https://softechsupply.com/contact-us">Contact</a></li>
+          <li><a href="mailto:support@softechsupply.com">support@softechsupply.com</a></li>
+          <li><a href="https://softechsupply.com/help">Help Center</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-legal">
+        <p>&copy; <span id="year"></span> Esphaera. All rights reserved.</p>
+        <p>Esphaera&trade; is a trademark of Esphaera Ltd.</p>
+        <p><a href="#privacy">Privacy Policy</a> · <a href="#terms">Terms of Service</a> · <a href="https://softechsupply.com/support">Support</a></p>
+      </div>
     </div>
   </footer>
   <script src="script.js"></script>
