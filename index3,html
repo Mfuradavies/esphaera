@@ -1,0 +1,280 @@
+<div class="max-w-7xl mx-auto px-4 py-10 w-full md:w-3/4 order-1 md:order-2">
+
+        <!-- Breadcrumb --> 
+        <div class="container mx-auto mb-3"> 
+            <nav class="text-sm text-gray-500" aria-label="Breadcrumb">
+                <ol class="flex flex-wrap items-center gap-1">
+                    <li><a href="/" class="hover:text-cyan-600">Home</a></li>
+                    <li aria-hidden="true">/</li>
+                    <li><a href="/courses" class="hover:text-cyan-600">Learn</a></li>
+                    <li aria-hidden="true">/</li>
+                    <li class="text-gray-700 font-medium" aria-current="page">Arduino &amp; IoT Tutorials</li>
+                </ol>
+            </nav>
+        </div>
+
+        <h1 class="text-3xl font-bold text-gray-900 mb-4">
+            Arduino, ESP32 &amp; Raspberry Pi Tutorials
+        </h1>
+
+        <p class="text-gray-600 w-full mb-2 leading-relaxed">
+            Free, hands-on <strong>IoT and embedded systems tutorials</strong> covering
+            <strong>Arduino</strong>, <strong>ESP32</strong>, <strong>Raspberry Pi</strong>, sensors, and
+            wireless communication; written and tested by SoftTech Supply in Kigali, Rwanda. Every guide
+            includes wiring diagrams, working code, and a real project build, whether you're wiring your first
+            sensor or building a full automation system.
+        </p>
+
+        <!-- Trust / stats bar - fill in real numbers -->
+        <div class="flex flex-wrap gap-6 text-sm text-gray-700 mb-8 mt-4">
+            <div>
+                <strong class="text-cyan-600 text-lg">14+</strong>
+                Free Tutorials
+            </div>
+        
+            <div>
+                <strong class="text-cyan-600 text-sm">Arduino • ESP32 • Raspberry Pi</strong>
+                Projects &amp; Guides
+            </div>
+        
+            <div>
+                <strong class="text-cyan-600 text-sm">Kigali, Rwanda</strong>
+                Based &amp; Serving Worldwide
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <a href="https://softechsupply.com/courses/how-to-build-a-line-tracking-robot-using-arduino-uno-and-infrared-sensor" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="How to build a line tracking robot using Arduino UNO AND infrared sensor - Intermediate tutorial">
+
+                    <img src="/img/iot_courses/1785003561_1001127454.jpg" alt="How to build a line tracking robot using Arduino UNO AND infrared sensor wiring diagram and tutorial - Intermediate level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Intermediate
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">How to build a line tracking robot using Arduino UNO AND infrared sensor</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            In this intermediate-level course, students will build a line tracking robot using an Arduino UNO and infrared sensors....
+                        </p>
+                    </div>
+                </a>
+                            <a href="https://softechsupply.com/courses/how-to-use-esp8266-nodemcu-v3-wireless-module-to-connect-to-wifi" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="How to use ESP8266 NodeMCU V3 Wireless module to connect to WiFi - Beginner tutorial">
+
+                    <img src="/img/iot_courses/1784897513_esp8266_to_WiFi.png" alt="How to use ESP8266 NodeMCU V3 Wireless module to connect to WiFi wiring diagram and tutorial - Beginner level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Beginner
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">How to use ESP8266 NodeMCU V3 Wireless module to connect to WiFi</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            In this tutorial, students will learn how to connect the ESP8266 NodeMCU V3 Wireless module to a WiFi network and displa...
+                        </p>
+                    </div>
+                </a>
+                            <a href="https://softechsupply.com/courses/how-to-use-atgm336h-gpsbds-module-with-antenna-with-an-arduino-uno" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="How to use ATGM336H GPS+BDS Module with Antenna with an Arduino Uno - Beginner tutorial">
+
+                    <img src="/img/iot_courses/1784896346_gps_with_arduino.png" alt="How to use ATGM336H GPS+BDS Module with Antenna with an Arduino Uno wiring diagram and tutorial - Beginner level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Beginner
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">How to use ATGM336H GPS+BDS Module with Antenna with an Arduino Uno</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            This tutorial will guide you through building a simple GPS tracking system using the ATGM336H GPS+BDS Module with an ant...
+                        </p>
+                    </div>
+                </a>
+                            <a href="https://softechsupply.com/courses/how-to-use-rfid-reader-module-1356mhz-with-an-arduino-uno" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="How to use RFID Reader Module 13.56Mhz with an Arduino UNO - Beginner tutorial">
+
+                    <img src="/img/iot_courses/1784886436_rfid_with_arduinouno.png" alt="How to use RFID Reader Module 13.56Mhz with an Arduino UNO wiring diagram and tutorial - Beginner level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Beginner
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">How to use RFID Reader Module 13.56Mhz with an Arduino UNO</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            This tutorial is designed for beginners to learn how to use the RFID Reader Module 13.56Mhz with an Arduino UNO for a si...
+                        </p>
+                    </div>
+                </a>
+                            <a href="https://softechsupply.com/courses/how-to-use-the-hc-sr501-pir-motion-sensor-module-with-an-arduino-uno" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="How to Use the HC-SR501 PIR Motion Sensor Module with an Arduino Uno - Intermediate tutorial">
+
+                    <img src="/img/iot_courses/1784883064_pir.png" alt="How to Use the HC-SR501 PIR Motion Sensor Module with an Arduino Uno wiring diagram and tutorial - Intermediate level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Intermediate
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">How to Use the HC-SR501 PIR Motion Sensor Module with an Arduino Uno</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            In this tutorial, students will learn how to use the HC-SR501 PIR Motion Sensor Module with an Arduino Uno to track moti...
+                        </p>
+                    </div>
+                </a>
+                            <a href="https://softechsupply.com/courses/how-to-use-hc-sr04-ultrasonic-sensor-on-arduino-uno" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="How to use HC-SR04 Ultrasonic Sensor on Arduino UNO - Beginner tutorial">
+
+                    <img src="/img/iot_courses/1784721804_uno.png" alt="How to use HC-SR04 Ultrasonic Sensor on Arduino UNO wiring diagram and tutorial - Beginner level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Beginner
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">How to use HC-SR04 Ultrasonic Sensor on Arduino UNO</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            This course is designed for beginners who want to learn how to use the HC-SR04 Ultrasonic Sensor with Arduino Uno to mea...
+                        </p>
+                    </div>
+                </a>
+                            <a href="https://softechsupply.com/courses/how-to-use-xm-18s-egg-incubator-controller-full-automatic-control" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="How to use XM-18S Egg Incubator Controller Full Automatic Control - Beginner tutorial">
+
+                    <img src="/img/iot_courses/1784717431_1782988829_incu1.png" alt="How to use XM-18S Egg Incubator Controller Full Automatic Control wiring diagram and tutorial - Beginner level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Beginner
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">How to use XM-18S Egg Incubator Controller Full Automatic Control</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            Welcome to this course where you will learn how to use the XM-18S Egg Incubator Controller Full Automatic Control to bui...
+                        </p>
+                    </div>
+                </a>
+                            <a href="https://softechsupply.com/courses/how-to-connect-esp32-on-wifi" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="How to connect esp32 on WiFi - Beginner tutorial">
+
+                    <img src="/img/iot_courses/1784716819_esp32_now.png" alt="How to connect esp32 on WiFi wiring diagram and tutorial - Beginner level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Beginner
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">How to connect esp32 on WiFi</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            Welcome to this course where you will learn how to connect your ESP32 board to a WiFi network. This is an essential step...
+                        </p>
+                    </div>
+                </a>
+                            <a href="https://softechsupply.com/courses/how-to-build-an-esp32-based-electronic-voting-system" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="How to build an ESP32-based electronic voting system - Intermediate tutorial">
+
+                    <img src="/img/iot_courses/1784716125_voting.png" alt="How to build an ESP32-based electronic voting system wiring diagram and tutorial - Intermediate level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Intermediate
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">How to build an ESP32-based electronic voting system</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            This course will guide you through building an ESP32-based electronic voting system, a project that combines multiple ha...
+                        </p>
+                    </div>
+                </a>
+                            <a href="https://softechsupply.com/courses/how-to-build-an-esp32-based-door-access-control-system-using-keypad-for-password-authentication" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="How to build an ESP32-based door access control system using keypad for password authentication - Intermediate tutorial">
+
+                    <img src="/img/iot_courses/1784712610_door access.png" alt="How to build an ESP32-based door access control system using keypad for password authentication wiring diagram and tutorial - Intermediate level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Intermediate
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">How to build an ESP32-based door access control system using keypad for password authentication</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            This course will guide you through the process of building a door access control system using an ESP32 board, a 4x4 keyp...
+                        </p>
+                    </div>
+                </a>
+                            <a href="https://softechsupply.com/courses/how-to-build-esp32-based-automatic-car-wash-system" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="How to build ESP32-based automatic car wash system - Intermediate tutorial">
+
+                    <img src="/img/iot_courses/1784711051_carwash.png" alt="How to build ESP32-based automatic car wash system wiring diagram and tutorial - Intermediate level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Intermediate
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">How to build ESP32-based automatic car wash system</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            This course will guide you through building an ESP32-based automatic car wash system, where you'll learn to design and i...
+                        </p>
+                    </div>
+                </a>
+                            <a href="https://softechsupply.com/courses/smart-door-lock-with-rfid-and-servo-motor" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="Smart Door Lock with RFID and Servo Motor - Intermediate tutorial">
+
+                    <img src="/img/iot_courses/1784651690_samrt door.png" alt="Smart Door Lock with RFID and Servo Motor wiring diagram and tutorial - Intermediate level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Intermediate
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">Smart Door Lock with RFID and Servo Motor</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            In this course, you will build a smart door lock system that utilizes RFID technology to grant access to authorized indi...
+                        </p>
+                    </div>
+                </a>
+                            <a href="https://softechsupply.com/courses/build-a-wi-fi-weather-station-with-esp32" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="Build a Wi-Fi Weather Station with ESP32 - Beginner tutorial">
+
+                    <img src="/img/iot_courses/1784650969_station.png" alt="Build a Wi-Fi Weather Station with ESP32 wiring diagram and tutorial - Beginner level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Beginner
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">Build a Wi-Fi Weather Station with ESP32</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            Welcome to the Build a Wi-Fi Weather Station with ESP32 course, where you will learn to design and build a fully functio...
+                        </p>
+                    </div>
+                </a>
+                            <a href="https://softechsupply.com/courses/build-simple-project-with-arduino" class="block bg-white rounded-xl shadow-sm border hover:shadow-md transition overflow-hidden" aria-label="Build simple project with arduino - Beginner tutorial">
+
+                    <img src="/img/iot_courses/1784652283_now.png" alt="Build simple project with arduino wiring diagram and tutorial - Beginner level" class="w-full h-40 object-cover" loading="lazy" width="600" height="160">
+
+                    <div class="p-3">
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wide text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full mb-3">
+                            Beginner
+                        </span>
+                        <h2 class="font-bold text-gray-800 mb-2">Build simple project with arduino</h2>
+                        <p class="text-sm text-gray-500 line-clamp-3">
+                            Welcome to the Build Simple Project with Arduino course, designed for beginners looking to dive into the world of Intern...
+                        </p>
+                    </div>
+                </a>
+                    </div>
+
+        <div class="mt-8"></div>
+
+        <!-- SEO-rich footer content block -->
+        <div class="bg-gray-50 p-6 rounded-lg mt-10">
+            <h2 class="font-bold text-xl mb-4 text-gray-800">
+                Learn IoT &amp; Embedded Systems Online — Kigali, Rwanda
+            </h2>
+            <div class="text-gray-700 text-sm leading-relaxed space-y-3">
+                <p>
+                    These <strong>Arduino, ESP32, and Raspberry Pi tutorials</strong> are written for students,
+                    hobbyists, and professionals in Rwanda and beyond who want to learn practical electronics
+                    and embedded programming by building real hardware — not just watching videos. Each
+                    guide includes clear wiring diagrams, working sample code, and troubleshooting notes.
+                </p>
+                <p>
+                    Tutorials range from <strong>beginner-friendly</strong> first projects to
+                    <strong>intermediate</strong> builds like access-control systems, weather stations, and
+                    home automation. If you don't already have the components, you can order genuine Arduino
+                    boards, sensors, and modules from
+                    <a href="https://softechsupply.com/shop" class="text-cyan-600 font-semibold hover:underline">SoftTech Supply</a>,
+                    with delivery across Kigali and other parts of Rwanda.
+                </p>
+                <div class="bg-gray-50 p-2 rounded-lg mt-4">
+                    <p class="text-sm text-gray-700 font-medium mb-2">Looking for programming fundamentals instead?</p>
+                    <ul class="flex flex-wrap gap-x-4 gap-y-1 text-sm">
+                        <li><a href="https://softechsupply.com/html-course" class="text-cyan-600 font-semibold hover:underline">Free HTML Course</a></li>
+                        <li><a href="https://softechsupply.com/css-course" class="text-cyan-600 font-semibold hover:underline">Free CSS Course</a></li>
+                        <li><a href="https://softechsupply.com/javascript-course" class="text-cyan-600 font-semibold hover:underline">Free JavaScript Course</a></li>
+                        <li><a href="https://softechsupply.com/php-course" class="text-cyan-600 font-semibold hover:underline">Free PHP Course</a></li>
+                        <li><a href="https://softechsupply.com/sql-course" class="text-cyan-600 font-semibold hover:underline">Free SQL Course</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
